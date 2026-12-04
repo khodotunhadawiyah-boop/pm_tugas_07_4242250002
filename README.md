@@ -13,7 +13,7 @@ Aplikasi pencatat tugas kuliah dengan tiga halaman yang berbagi state: daftar tu
 
 | Halaman daftar | Halaman form | Halaman statistik |
 |---|---|---|
-| ![daftar](screenshots/daftar.png) | ![form](screenshots/form.png) | ![statistik](screenshots/statistik.png) |
+| ![daftar](screenshots/daftar.jpeg) | ![form](screenshots/form.jpeg) | ![statistik](screenshots/statistik.jpeg) |
 
 ## c. Letak setiap state dan alasannya
 
